@@ -10,5 +10,4 @@ Instalar el archivo xo
 
 
 ```
-$ sugar-install-bundle *NombreActividad*.xo
-```
+$ sugar-install-bundle *NombreActiv
