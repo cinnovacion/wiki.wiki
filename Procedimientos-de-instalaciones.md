@@ -6,7 +6,7 @@ $ sudo dnf -y install inkscape
 
 ```
 
-Para buscar el nombre de cualquier paquete 
+###Para buscar el nombre de cualquier paquete 
 
 
 ```
