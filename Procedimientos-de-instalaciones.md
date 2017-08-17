@@ -1,4 +1,4 @@
-###Instalacion de inkscape
+###Instalación de inkscape
 
 
 ```
