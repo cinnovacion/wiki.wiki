@@ -1,2 +1,9 @@
-### MariaDB Wordpress-Database
+### MariaDB Wordpress - Database
+
+```
+$ mysql -u root -p
+```
+
+
+
 
