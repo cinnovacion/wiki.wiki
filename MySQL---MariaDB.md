@@ -25,10 +25,34 @@ Ambos gestores de base de datos (MySQL y MariaDB) se encuentran actualmente en d
     - [Debian](#debian--y-ubuntu-1)
     - [CentOS](#centos-1)
 * [Primeros Pasos](#primerospasos)
+  - [Iniciar como servicio]()
+    - MySQL
+    - MariaDB
+  - Configurar inicial de Mysql/MariaDB
+    - MySQL
+    - MariaDB
+  - Conectar por primera vez
+    - MySQL
+    - MariaDB
 * [Entorno Gráfico](#entornografico)
   - [phpMyAdmin](phpmyadmin)
+    - [Fedora](#fedora-1)
+    - [Mageia](#mageia-)
+    - [ArchLinux](#archlinux-)
+    - [Debian](#debian--y-ubuntu-1)
+    - [CentOS](#centos-1)
   - [MySQL Workbench](mysqlworkbench)
+    - [Fedora](#fedora-1)
+    - [Mageia](#mageia-)
+    - [ArchLinux](#archlinux-)
+    - [Debian](#debian--y-ubuntu-1)
+    - [CentOS](#centos-1)
   - [DBeaver](dbeaver)
+    - [Fedora](#fedora-1)
+    - [Mageia](#mageia-)
+    - [ArchLinux](#archlinux-)
+    - [Debian](#debian--y-ubuntu-1)
+    - [CentOS](#centos-1)
 
 ## MySQL
 
@@ -94,33 +118,6 @@ debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/i
 # apt-get install mysql-client mysql-server
 ```
 
-Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
-
-[phpMyAdmin](https://www.phpmyadmin.net/):
-
-debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
-
-```shell-script
-# dnf -y install phpmyadmin
-```
-
-[MySQL Workbench](https://www.mysql.com/products/workbench/):
-
-debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
-
-```shell-script
-# dnf -y install mysql-workbench
-```
-
-[DBeaver](https://dbeaver.jkiss.org/):
-
-debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
-
-```shell-script
-$ wget https://dbeaver.jkiss.org/files/dbeaver-ce_latest_amd64.deb
-# apt-get install dbeaver-ce_latest_amd64.deb
-```
-
 #### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
 
 Instalar **Mysql**:
@@ -130,52 +127,6 @@ centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 ```shell-script
 $ wget 
 # yum install mysql-client mysql-server
-```
-
-Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
-
-[phpMyAdmin](https://www.phpmyadmin.net/):
-
-centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
-
-```shell-script
-# yum install epel-release
-# yum install phpmyadmin
-```
-
-> Nota: **phpMyAdmin** para **CentOS** se encuentra en el repositorio EPEL por lo tanto hay que agregar este repositorio para porde instalarlo.
-
-[MySQL Workbench](https://www.mysql.com/products/workbench/):
-
-**MySQL Workbench** para **CentOS** se encuantra en el repositorio comunitario oficial de **MySQL** por tanto hay que agragar este repositorio para poder instalarlo.
-
-centos 6 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
-
-```shell-script
-$ wget https://dev.mysql.com/get/mysql57-community-release-el6-11.noarch.rpm
-# yum -y install mysql57-community-release-el6-11.noarch.rpm
-```
-
-centos 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
-
-```shell-script
-$ wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
-# yum -y install mysql57-community-release-el7-11.noarch.rpm
-```
-
-centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
-
-```shell-script
-# yum -y install mysql-workbench
-```
-
-[DBeaver](https://dbeaver.jkiss.org/):
-
-centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
-
-```shell-script
-$ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
-# yum -y install dbeaver-ce-latest-stable.x86_64.rpm
 ```
 
 ## MariaDB
@@ -234,11 +185,15 @@ Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas c
 
 ### [phpMyAdmin](https://www.phpmyadmin.net/):
 
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 ```shell-script
 # dnf -y install phpMyAdmin
 ```
+
+#### [Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
 
 mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
 
@@ -246,13 +201,37 @@ mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 # urpmi phpmyadmin
 ```
 
+#### [ArchLinux](https://www.archlinux.org/) ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
 archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
 
 ```shell-script
 # pacman -S phpmyadmin
 ```
 
+#### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# dnf -y install phpmyadmin
+```
+
+#### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+# yum install epel-release
+# yum install phpmyadmin
+```
+
+> Nota: **phpMyAdmin** para **CentOS** se encuentra en el repositorio EPEL por lo tanto hay que agregar este repositorio para porde instalarlo.
+
+
 ### [MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
@@ -262,11 +241,15 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 
 > Nota: **MySQL Workbench** también se encuentra en el repositorio comunitario oficial de **MySQL** y es necesario agregarlo para poder instalarlo.
 
+#### [Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
 mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
 
 ```shell-script
 # urpmi mysql-workbench
 ```
+
+#### [ArchLinux](https://www.archlinux.org/) ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
 
 archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
 
@@ -274,7 +257,41 @@ archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 # pacman -S mysql-workbench
 ```
 
+#### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# dnf -y install mysql-workbench
+```
+
+#### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+**MySQL Workbench** para **CentOS** se encuantra en el repositorio comunitario oficial de **MySQL** por tanto hay que agragar este repositorio para poder instalarlo.
+
+centos 6 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget https://dev.mysql.com/get/mysql57-community-release-el6-11.noarch.rpm
+# yum -y install mysql57-community-release-el6-11.noarch.rpm
+```
+
+centos 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+# yum -y install mysql57-community-release-el7-11.noarch.rpm
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+# yum -y install mysql-workbench
+```
+
 ### [DBeaver](https://dbeaver.jkiss.org/):
+
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
@@ -283,6 +300,8 @@ $ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
 # dnf -y install dbeaver-ce-latest-stable.x86_64.rpm
 ```
 
+#### [Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
 mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
 
 ```shell-script
@@ -290,8 +309,28 @@ $ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
 # urpmi dbeaver-ce-latest-stable.x86_64.rpm
 ```
 
+#### [ArchLinux](https://www.archlinux.org/) ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
 archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
 
 ```shell-script
 # pacman -S dbeaver
+```
+
+#### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+$ wget https://dbeaver.jkiss.org/files/dbeaver-ce_latest_amd64.deb
+# apt-get install dbeaver-ce_latest_amd64.deb
+```
+
+#### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
+# yum -y install dbeaver-ce-latest-stable.x86_64.rpm
 ```
