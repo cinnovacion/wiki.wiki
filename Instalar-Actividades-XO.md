@@ -2,18 +2,24 @@
 
 ***
 
+## Hacer un archivo xo
+
+```shell-script
+$ cd /RutaDirectorioProyecto/NombreDirectorioProyecto
+$ python setup.py
+```
+
 ## Desde una memoria
 
-Acceder a la memoria.
+Acceder a la memoria:
 
 ```shell-script
 $ cd /run/media/olpc/NombreMemoria
-```
-
-Instalar el archivo xo
-
-```sh
 $ sugar-install-bundle NombreActividad
 ```
+
+## Desde internet
+
+Descargar el archivo con el navegado, terminada la descarga dar doble click en el enlace de descarga y se instalara automaticamente.
 
 ***
