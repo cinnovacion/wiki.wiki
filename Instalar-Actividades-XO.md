@@ -2,12 +2,12 @@
 
 Acceder a la memoria.
 
-```sh
+```shell-script
 $ cd /run/media/olpc/NombreMemoria
 ```
 
 Instalar el archivo xo
 
-```shell-script
+```sh
 $ sugar-install-bundle NombreActividad
 ```
