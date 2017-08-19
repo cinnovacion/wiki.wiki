@@ -16,7 +16,7 @@ Esta pagina contiene varios comando comunes y útiles de la terminal de la mayor
 
 El comando `su` sirve para cambiar entre diferentes usuarios. Principalmente es usado para hacer el cambio el usuario predeterminado de la instalación actual y el usuario root (usuario con todo los privilegio o usuario de la raiz `/`):
 
-```sh
+```shell-script
 $ su
 $ Contraseña:
 ```
@@ -27,12 +27,12 @@ $ Contraseña:
 
 Copiar un archivo:
 
-```bash
+```shell-script
 $ cp /RutaArchivo/NombreArchivo /RutaDestinoArchivo
 ```
 Copiar un directorio:
 
-```zsh
+```shell-script
 $ cp -r /RutaDirectorio/NombreDirectorio /RutaDestinoDirectorio
 ```
 
