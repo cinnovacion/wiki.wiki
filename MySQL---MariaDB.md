@@ -17,7 +17,13 @@ Ambos gestores de base de datos (MySQL y MariaDB) se encuentran actualmente en d
     - [Fedora](#fedora-)
     - [Debian](#debian--y-ubuntu-)
     - [CentOS](#centos-)
- 
+* [MariaDB](#mariadb)
+  - [Instalación](#instalaci%C3%B3n-1)
+    - [Mageia](#mageia-)
+    - [ArchLinux](#archlinux-)
+* [Entorno Gráfico](#entornografico)
+  - [Fedora]()
+
 ## MySQL
 
 ### Instalación
@@ -70,35 +76,6 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 
 ```shell-script
 $ mysql -u root -p
-```
-
-Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
-
-[phpMyAdmin](https://www.phpmyadmin.net/):
-
-fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
-
-```shell-script
-# dnf -y install phpMyAdmin
-```
-
-[MySQL Workbench](https://www.mysql.com/products/workbench/):
-
-fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
-
-```shell-script
-# dnf -y install mysql-workbench-community
-```
-
-> Nota: **MySQL Workbench** también se encuentra en el repositorio comunitario oficial de **MySQL** y es necesario agregarlo para poder instalarlo.
-
-[DBeaver](https://dbeaver.jkiss.org/):
-
-fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
-
-```shell-script
-$ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
-# dnf -y install dbeaver-ce-latest-stable.x86_64.rpm
 ```
 
 #### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
@@ -193,4 +170,140 @@ centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 ```shell-script
 $ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
 # yum -y install dbeaver-ce-latest-stable.x86_64.rpm
+```
+
+## MariaDB
+
+### Instalación
+
+#### [Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+Instalar **MariaDB**:
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+# urpmi mariadb
+```
+
+Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
+
+[phpMyAdmin](https://www.phpmyadmin.net/):
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+# urpmi phpmyadmin
+```
+
+[MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+# urpmi mysql-workbench
+```
+
+[DBeaver](https://dbeaver.jkiss.org/):
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+$ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
+# urpmi dbeaver-ce-latest-stable.x86_64.rpm
+```
+
+#### [ArchLinux](https://www.archlinux.org/) ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+Instalar **MariaDB**:
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+# pacman -S mariadb mariadb-clients
+```
+
+## Primeros pasos
+
+### Iniciar **MySQL** como servicio:
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+# systemctl start mysqld.service
+```
+
+### Configurar inicial de **Mysql**:
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+### Conectar con **MySQL** por primera vez:
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+## Entorno Gráfico
+
+Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
+
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+[phpMyAdmin](https://www.phpmyadmin.net/):
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+# dnf -y install phpMyAdmin
+```
+
+[MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+# dnf -y install mysql-workbench-community
+```
+
+> Nota: **MySQL Workbench** también se encuentra en el repositorio comunitario oficial de **MySQL** y es necesario agregarlo para poder instalarlo.
+
+[DBeaver](https://dbeaver.jkiss.org/):
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+$ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
+# dnf -y install dbeaver-ce-latest-stable.x86_64.rpm
+```
+
+#### [ArchLinux](https://www.archlinux.org/) ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+[phpMyAdmin](https://www.phpmyadmin.net/):
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+# pacman -S phpmyadmin
+```
+
+[MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+# pacman -S mysql-workbench
+```
+
+[DBeaver](https://dbeaver.jkiss.org/):
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+# pacman -S dbeaver
 ```
