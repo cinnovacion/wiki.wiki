@@ -1,4 +1,4 @@
-[[https://github.com/cinnovacion/wiki/blob/master/tux-simple.svg|alt=TUX]]
+[[https://github.com/cinnovacion/wiki/blob/master/img/tux-simple.png|alt=TUX]]
 
 
 Esta pagina contiene varios comando comunes y útiles de la terminal de la mayoría de las Distribuciones Linux.
