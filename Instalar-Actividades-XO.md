@@ -8,6 +8,6 @@ $ cd /run/media/olpc/NombreMemoria
 
 Instalar el archivo xo
 
-
+```shell-script
+$ sugar-install-bundle NombreActividad
 ```
-$ sugar-install-bundle *NombreActiv
