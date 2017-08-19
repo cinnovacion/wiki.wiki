@@ -1,3 +1,6 @@
+[[https://github.com/cinnovacion/wiki/blob/master/tux-simple.svg|alt=TUX]]
+
+
 Esta pagina contiene varios comando comunes y útiles de la terminal de la mayoría de las Distribuciones Linux.
 
 > Nota: Los comando precedidos por `$` son ejecutas como usuario de escritorio y los comandos precedidos por `#` son comando ejecutados como usuario root.
