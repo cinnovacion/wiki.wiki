@@ -1,4 +1,4 @@
-[[https://github.com/cinnovacion/wiki/blob/master/CI.png|alt=LogoCI]]
+[[https://github.com/cinnovacion/wiki/blob/master/img/CI.png|alt=Logo Centro de Innovación]]
 
 ***
 
