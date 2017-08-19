@@ -7,7 +7,10 @@ Esta pagina contiene varios comando comunes y útiles de la terminal de la mayor
 > Nota: Los comando precedidos por `$` son ejecutas como usuario de escritorio y los comandos precedidos por `#` son comando ejecutados como usuario root.
 
 ## Contenido
-* [Contenido](https://github.com/cinnovacion/wiki/wiki/Comando-b%C3%A1sicos-Linux/#contenido)
+* [Contenido](#contenido)
+* [Cambiar usuario](#cambiar-usuario)
+* [Borrar archivo](#copiar-archivos)
+* [Saber la dirección ip de mi maquina](#saber-la-direcci%C3%B3n-ip-de-mi-maquina)
 
 ## Cambiar usuario
 
