@@ -2,6 +2,8 @@
 
 [**MariaDB**](https://mariadb.org/) es un gestor de bases de datos derivado de MySQL. Es desarrollado por Michael (Monty) Widenius (fundador de MySQL). Tiene una alta compatibilidad con MySQL ya que posee las mismas órdenes, interfaces, APIs y bibliotecas, siendo su objetivo poder cambiar un servidor por otro directamente. MariaDB surge a raíz de la compra de Sun Microsystems por parte de Oracle. MariaDB es un fork directo de MySQL que asegura la existencia de una versión de este producto con licencia GPL.
 
+> Asumimos que todos los paquetes mencionados son para arquitectura 64 bits.
+
 ![Logo MySQL y Logo MariaDB](https://github.com/cinnovacion/wiki/blob/master/img/mm.png)
 
 ***
@@ -13,12 +15,13 @@ Ambos gestores de base de datos (MySQL y MariaDB) se encuentran actualmente en d
 * [MySQL](#mysql)
   - [Instalación](#instalaci%C3%B3n)
     - [Fedora](#fedora-)
+    - [Debian](#debian--y-ubuntu-)
  
 ## MySQL
 
 ### Instalación
 
-#### Fedora ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
  
 Para Fedora en necesario agregar el repositorio comunitario oficial de **MySQL** a fedora:
 
@@ -54,11 +57,15 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 
 Configurar inicial de **Mysql**:
 
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
 ```shell-script
 $ mysql_secure_installation
 ```
 
 Conectar con **MySQL** por primera vez:
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 ```shell-script
 $ mysql -u root -p
@@ -68,11 +75,15 @@ Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas c
 
 [phpMyAdmin](https://www.phpmyadmin.net/):
 
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
 ```shell-script
 # dnf -y install phpMyAdmin
 ```
 
 [MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 ```shell-script
 # dnf -y install mysql-workbench-community
@@ -80,7 +91,46 @@ Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas c
 
 [DBeaver](https://dbeaver.jkiss.org/):
 
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
 ```shell-script
 $ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
 # dnf -y install dbeaver-ce-latest-stable.x86_64.rpm
+```
+
+#### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+Instalar **Mysql**:
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# apt-get install mysql-client mysql-server
+```
+
+Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
+
+[phpMyAdmin](https://www.phpmyadmin.net/):
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# dnf -y install phpmyadmin
+```
+
+[MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# dnf -y install mysql-workbench
+```
+
+[DBeaver](https://dbeaver.jkiss.org/):
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+$ wget https://dbeaver.jkiss.org/files/dbeaver-ce_latest_amd64.deb
+# apt-get install dbeaver-ce_latest_amd64.deb
 ```
