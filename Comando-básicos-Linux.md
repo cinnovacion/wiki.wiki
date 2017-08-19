@@ -1,10 +1,41 @@
 Esta pagina contiene varios comando comunes y útiles de la terminal de la mayoría de las Distribuciones Linux.
 
+> Nota: Los comando precedidos por `$` son ejecutas como usuario de escritorio y los comandos precedidos por `#` son comando ejecutados como usuario root.
+
+## Cambiar usuario
+
+El comando `su` sirve para cambiar entre diferentes usuarios. Principalmente es usado para hacer el cambio el usuario predeterminado de la instalación actual y el usuario root (usuario con todo los privilegio o usuario de la raiz `/`):
+
+```shell-script
+$ su
+$ Contraseña:
+```
+
+> Nota: Luego de ingresar el comando pedirá la contraseña de la cuenta del usuario root, por razones de seguridad la contraseña o se escribirá pero si se ingresara.
+
 ## Copiar archivos
 
 Copiar un archivo:
 
-```shell
-$ cp /RutaArchivo/NombreArchivo /RutaDestino
+```shell-script
+$ cp /RutaArchivo/NombreArchivo /RutaDestinoArchivo
+```
+Copiar un directorio:
+
+```shell-script
+$ cp -r /RutaDirectorio/NombreDirectorio /RutaDestinoDirectorio
 ```
 
+## Borrar archivos
+
+Borrar un archivo:
+
+```shell-script
+$ rm /RutaArchivo/NombreArchivo
+```
+
+Borrar un directorio
+
+```shell-script
+$ rm -rf /RutaDirectorio/NombreDirectorio
+```
