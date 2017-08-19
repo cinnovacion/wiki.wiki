@@ -2,6 +2,8 @@
 
 ***
 
+> Todos lo comandos en esta pagina son ejecutados desde una laptop xo.
+
 ## Hacer un archivo xo
 
 ```shell-script
