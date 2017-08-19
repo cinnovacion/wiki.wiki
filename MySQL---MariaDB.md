@@ -16,6 +16,7 @@ Ambos gestores de base de datos (MySQL y MariaDB) se encuentran actualmente en d
   - [Instalación](#instalaci%C3%B3n)
     - [Fedora](#fedora-)
     - [Debian](#debian--y-ubuntu-)
+    - [CentOS](#centos-)
  
 ## MySQL
 
@@ -89,6 +90,8 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 # dnf -y install mysql-workbench-community
 ```
 
+> Nota: **MySQL Workbench** también se encuentra en el repositorio comunitario oficial de **MySQL** y es necesario agregarlo para poder instalarlo.
+
 [DBeaver](https://dbeaver.jkiss.org/):
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
@@ -133,4 +136,61 @@ debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/i
 ```shell-script
 $ wget https://dbeaver.jkiss.org/files/dbeaver-ce_latest_amd64.deb
 # apt-get install dbeaver-ce_latest_amd64.deb
+```
+
+#### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+Instalar **Mysql**:
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget 
+# yum install mysql-client mysql-server
+```
+
+Adicionalmente se pueden instalar varios clientes gráficos para el manejo mas cómodo de las base de datos:
+
+[phpMyAdmin](https://www.phpmyadmin.net/):
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+# yum install epel-release
+# yum install phpmyadmin
+```
+
+> Nota: **phpMyAdmin** para **CentOS** se encuentra en el repositorio EPEL por lo tanto hay que agregar este repositorio para porde instalarlo.
+
+[MySQL Workbench](https://www.mysql.com/products/workbench/):
+
+**MySQL Workbench** para **CentOS** se encuantra en el repositorio comunitario oficial de **MySQL** por tanto hay que agragar este repositorio para poder instalarlo.
+
+centos 6 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget https://dev.mysql.com/get/mysql57-community-release-el6-11.noarch.rpm
+# yum -y install mysql57-community-release-el6-11.noarch.rpm
+```
+
+centos 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+# yum -y install mysql57-community-release-el7-11.noarch.rpm
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+# yum -y install mysql-workbench
+```
+
+[DBeaver](https://dbeaver.jkiss.org/):
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ wget https://dbeaver.jkiss.org/files/dbeaver-ce-latest-stable.x86_64.rpm
+# yum -y install dbeaver-ce-latest-stable.x86_64.rpm
 ```
