@@ -6,6 +6,9 @@ Esta pagina contiene varios comando comunes y útiles de la terminal de la mayor
 
 > Nota: Los comando precedidos por `$` son ejecutas como usuario de escritorio y los comandos precedidos por `#` son comando ejecutados como usuario root.
 
+## Contenido
+* [Contenido](https://github.com/cinnovacion/wiki/wiki/Comando-b%C3%A1sicos-Linux/#contenido)
+
 ## Cambiar usuario
 
 El comando `su` sirve para cambiar entre diferentes usuarios. Principalmente es usado para hacer el cambio el usuario predeterminado de la instalación actual y el usuario root (usuario con todo los privilegio o usuario de la raiz `/`):
