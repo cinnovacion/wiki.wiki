@@ -1,4 +1,4 @@
-[[https://github.com/cinnovacion/wiki/blob/master/img/tux-simple.png|alt=TUX]]
+[[https://github.com/cinnovacion/wiki/blob/master/img/tux-simple.png|alt=Logo Linux]]
 
 ***
 
