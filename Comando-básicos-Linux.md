@@ -42,3 +42,15 @@ Borrar un directorio
 ```shell-script
 $ rm -rf /RutaDirectorio/NombreDirectorio
 ```
+
+## Saber la dirección ip de mi maquina
+
+```shell-script
+$ ifconfig
+```
+
+Alternativamente:
+
+```shell-script
+$ ip addr
+```
