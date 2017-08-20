@@ -12,13 +12,12 @@ Ambos gestores de base de datos (MySQL y MariaDB) se encuentran actualmente en d
 
 ## Contenido
 
-* [MySQL](#mysql)
-  - [Instalación](#instalaci%C3%B3n)
+* [Instalación](#instalaci%C3%B3n)
+  - [MySQL](#mysql)
     - [Fedora](#fedora-)
     - [Debian](#debian--y-ubuntu-)
     - [CentOS](#centos-)
-* [MariaDB](#mariadb)
-  - [Instalación](#instalaci%C3%B3n-1)
+  - [MariaDB](#mariadb)
     - [Fedora](#fedora-1)
     - [Mageia](#mageia-)
     - [ArchLinux](#archlinux-)
