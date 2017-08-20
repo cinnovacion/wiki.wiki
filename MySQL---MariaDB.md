@@ -159,9 +159,9 @@ $ wget
 
 ## Primeros pasos
 
-### Iniciar **MySQL** como servicio:
+### Iniciar como servicio:
 
-#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+#### MySQL
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
@@ -169,7 +169,11 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 # systemctl start mysqld.service
 ```
 
-### Configurar inicial de **Mysql**:
+#### MariaDB
+
+### Configurar inicial
+
+#### MySQL
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
@@ -177,13 +181,19 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 $ mysql_secure_installation
 ```
 
+#### MariaDB
+
 ### Conectar con **MySQL** por primera vez:
+
+#### MySQL
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 ```shell-script
 $ mysql -u root -p
 ```
+
+#### MariaDB
 
 ## Entorno Gráfico
 
