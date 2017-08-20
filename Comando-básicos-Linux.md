@@ -12,8 +12,6 @@ Esta pagina contiene varios comando comunes y útiles de la terminal de la mayor
 * [Borrar archivo](#copiar-archivos)
 * [Saber la dirección ip de mi maquina](#saber-la-direcci%C3%B3n-ip-de-mi-maquina)
 * [DNF](#dnf)
-  - [Instalar aplicaciones](#instalar-aplicaciones)
-  - [Buscar nombres de paquetes]()
 
 ## Cambiar usuario
 
@@ -28,12 +26,12 @@ $ Contraseña:
 
 ## Copiar archivos
 
-Copiar un archivo:
+### Copiar un archivo:
 
 ```shell-script
 $ cp /RutaArchivo/NombreArchivo /RutaDestinoArchivo
 ```
-Copiar un directorio:
+### Copiar un directorio:
 
 ```shell-script
 $ cp -r /RutaDirectorio/NombreDirectorio /RutaDestinoDirectorio
@@ -41,13 +39,13 @@ $ cp -r /RutaDirectorio/NombreDirectorio /RutaDestinoDirectorio
 
 ## Borrar archivos
 
-Borrar un archivo:
+### Borrar un archivo:
 
 ```shell-script
 $ rm /RutaArchivo/NombreArchivo
 ```
 
-Borrar un directorio
+### Borrar un directorio
 
 ```shell-script
 $ rm -rf /RutaDirectorio/NombreDirectorio
