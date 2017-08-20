@@ -106,6 +106,16 @@ $ wget
 
 ### MariaDB
 
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+Instalar **MariaDB**:
+
+```shell-script
+# dnf -y install mariadb mariadb-server
+```
+
 #### [Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
 
 Instalar **MariaDB**:
@@ -124,6 +134,27 @@ archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 
 ```shell-script
 # pacman -S mariadb mariadb-clients
+```
+
+#### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+Instalar **MariaDB**:
+
+```shell-script
+# apt-get install mariadb-client mariadb-server
+```
+
+#### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+Instalar **MariaDB**:
+
+```shell-script
+$ wget 
+# yum install mariadb mariadb-server
 ```
 
 ## Primeros pasos
