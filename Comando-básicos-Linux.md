@@ -62,4 +62,14 @@ Alternativamente:
 $ ip addr
 ```
 
+## Instalar aplicaciones
+
+[Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+Fedora usar el gestor de paquetes [DNF](https://fedoraproject.org/wiki/DNF?rd=Dnf) con el cual podemos instalar, desinstalar y manejar toda la paqueteria de fedora y otras distribuciones derivadas de fedora o que adopten **DNF** como su gesotr  de paquetes.
+
+```shell-script
+# dnf -y install NombrePaquete
+```
+
 ***
