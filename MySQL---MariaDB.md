@@ -12,50 +12,50 @@ Ambos gestores de base de datos (MySQL y MariaDB) se encuentran actualmente en d
 
 ## Contenido
 
-* [Instalación](#instalaci%C3%B3n)
-  - [MySQL](#mysql)
-    - [Fedora](#fedora-)
-    - [Debian](#debian--y-ubuntu-)
-    - [CentOS](#centos-)
-  - [MariaDB](#mariadb)
-    - [Fedora](#fedora-1)
-    - [Mageia](#mageia-)
-    - [ArchLinux](#archlinux-)
-    - [Debian](#debian--y-ubuntu-1)
-    - [CentOS](#centos-1)
-* [Primeros Pasos](#primerospasos)
+* [Instalación]()
+  - [MySQL]()
+    - [Fedora]()
+    - [Debian]()
+    - [CentOS]()
+  - [MariaDB]()
+    - [Fedora]()
+    - [Mageia]()
+    - [ArchLinux]()
+    - [Debian]()
+    - [CentOS]()
+* [Primeros Pasos]()
   - [Iniciar como servicio]()
-    - MySQL
-    - MariaDB
-  - Configurar inicial de Mysql/MariaDB
-    - MySQL
-    - MariaDB
-  - Conectar por primera vez
-    - MySQL
-    - MariaDB
-* [Entorno Gráfico](#entornografico)
-  - [phpMyAdmin](phpmyadmin)
-    - [Fedora](#fedora-1)
-    - [Mageia](#mageia-)
-    - [ArchLinux](#archlinux-)
-    - [Debian](#debian--y-ubuntu-1)
-    - [CentOS](#centos-1)
-  - [MySQL Workbench](mysqlworkbench)
-    - [Fedora](#fedora-1)
-    - [Mageia](#mageia-)
-    - [ArchLinux](#archlinux-)
-    - [Debian](#debian--y-ubuntu-1)
-    - [CentOS](#centos-1)
-  - [DBeaver](dbeaver)
-    - [Fedora](#fedora-1)
-    - [Mageia](#mageia-)
-    - [ArchLinux](#archlinux-)
-    - [Debian](#debian--y-ubuntu-1)
-    - [CentOS](#centos-1)
+    - [MySQL]()
+    - [MariaDB]()
+  - [Configurar inicial de Mysql/MariaDB]()
+  - [MySQL]()
+  - [MariaDB]()
+  - [Conectar por primera vez]()
+    - [MySQL]()
+    - [MariaDB]()
+* [Entorno Gráfico]()
+  - [phpMyAdmin]()
+    - [Fedora]()
+    - [Mageia]()
+    - [ArchLinux]()
+    - [Debian]()
+    - [CentOS]()
+  - [MySQL Workbench]()
+    - [Fedora]()
+    - [Mageia]()
+    - [ArchLinux]()
+    - [Debian]()
+    - [CentOS]()
+  - [DBeaver]()
+    - [Fedora]()
+    - [Mageia]()
+    - [ArchLinux]()
+    - [Debian]()
+    - [CentOS]()
 
-## MySQL
+## Instalación
 
-### Instalación
+### MySQL
 
 #### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
  
@@ -83,30 +83,6 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 # dnf -y install community-mysql community-mysql-server
 ```
 
-Iniciar **MySQL** como servicio:
-
-fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
-
-```shell-script
-# systemctl start mysqld.service
-```
-
-Configurar inicial de **Mysql**:
-
-fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
-
-```shell-script
-$ mysql_secure_installation
-```
-
-Conectar con **MySQL** por primera vez:
-
-fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
-
-```shell-script
-$ mysql -u root -p
-```
-
 #### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
 
 Instalar **Mysql**:
@@ -128,9 +104,7 @@ $ wget
 # yum install mysql-client mysql-server
 ```
 
-## MariaDB
-
-### Instalación
+### MariaDB
 
 #### [Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
 
@@ -155,6 +129,8 @@ archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 ## Primeros pasos
 
 ### Iniciar **MySQL** como servicio:
+
+#### [Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
 fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
 
