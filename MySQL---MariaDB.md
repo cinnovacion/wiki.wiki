@@ -138,9 +138,9 @@ archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/
 
 #### [Debian](https://www.debian.org/) ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) y [Ubuntu](https://www.ubuntu.com/) ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
 
-debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
-
 Instalar **MariaDB**:
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
 
 ```shell-script
 # apt-get install mariadb-client mariadb-server
@@ -148,9 +148,9 @@ Instalar **MariaDB**:
 
 #### [CentOS](https://www.centos.org/) ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
 
-centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
-
 Instalar **MariaDB**:
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
 
 ```shell-script
 $ wget 
@@ -169,7 +169,61 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 # systemctl start mysqld.service
 ```
 
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+# systemctl start mysqld.service
+```
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+# systemctl start mysqld.service
+```
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# systemctl start mysqld.service
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+# systemctl start mysqld.service
+```
+
 #### MariaDB
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+# systemctl start mariadb.service
+```
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+# systemctl start mysqld.service
+```
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+# systemctl start mariadb.service
+```
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+# systemctl start mariadb.service
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+# systemctl start mariadb.service
+```
 
 ### Configurar inicial
 
@@ -181,9 +235,63 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 $ mysql_secure_installation
 ```
 
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
 #### MariaDB
 
-### Conectar con **MySQL** por primera vez:
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ mysql_secure_installation
+```
+
+### Conectar por primera vez
 
 #### MySQL
 
@@ -193,7 +301,61 @@ fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/im
 $ mysql -u root -p
 ```
 
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
 #### MariaDB
+
+fedora 25 y 26 ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+mageia 5 y 6 ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+archlinux ![ArchLinux Logo](https://github.com/cinnovacion/wiki/blob/master/img/arch-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+debian 7, 8 y 9 ![Debian Logo](https://github.com/cinnovacion/wiki/blob/master/img/debian-min.png) / Ubuntu 14.04 LTS, 16.04 LTS, 16.10 y 17.04 ![Ubuntu Logo](https://github.com/cinnovacion/wiki/blob/master/img/ubuntu.png)
+
+```shell-script
+$ mysql -u root -p
+```
+
+centos 6 y 7 ![CentOS Logo](https://github.com/cinnovacion/wiki/blob/master/img/centos-min.png)
+
+```shell-script
+$ mysql -u root -p
+```
 
 ## Entorno Gráfico
 
