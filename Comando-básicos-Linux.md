@@ -11,6 +11,9 @@ Esta pagina contiene varios comando comunes y útiles de la terminal de la mayor
 * [Cambiar usuario](#cambiar-usuario)
 * [Borrar archivo](#copiar-archivos)
 * [Saber la dirección ip de mi maquina](#saber-la-direcci%C3%B3n-ip-de-mi-maquina)
+* [DNF](#dnf)
+  - [Instalar aplicaciones](#instalar-aplicaciones)
+  - [Buscar nombres de paquetes]()
 
 ## Cambiar usuario
 
@@ -62,14 +65,20 @@ Alternativamente:
 $ ip addr
 ```
 
-## Instalar aplicaciones
+## DNF
 
-[Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png)
+[Fedora](https://getfedora.org/es/) ![Fedora Logo](https://github.com/cinnovacion/wiki/blob/master/img/fedora-min.png) usa el gestor de paquetes [DNF](https://fedoraproject.org/wiki/DNF?rd=Dnf) con el cual podemos instalar, desinstalar y manejar toda la paqueteria de fedora y otras distribuciones derivadas de fedora o que adopten **DNF** como su gesotr  de paquetes.
 
-Fedora usar el gestor de paquetes [DNF](https://fedoraproject.org/wiki/DNF?rd=Dnf) con el cual podemos instalar, desinstalar y manejar toda la paqueteria de fedora y otras distribuciones derivadas de fedora o que adopten **DNF** como su gesotr  de paquetes.
+### Instalar aplicaciones
 
 ```shell-script
 # dnf -y install NombrePaquete
+```
+
+### Buscar nombres de paquetes
+
+```shell-script
+# dnf search NombrePaquete
 ```
 
 ***
