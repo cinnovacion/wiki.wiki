@@ -7,7 +7,7 @@ MINOR cuando agrega funcionalidad de una manera compatible con versiones anterio
 PATCH cuando haga correcciones de errores compatibles con versiones anteriores.
 Las etiquetas adicionales para los metadatos de pre-lanzamiento y de compilación están disponibles como extensiones al formato MAJOR.MINOR.PATCH.
 
-Introducción
+## Introducción
 
 En el mundo de la administración de software existe un lugar de pavor llamado "infierno de dependencia". Cuanto más grande su sistema crece y más paquetes se integran en su software, más probable es que se encuentre, un día, en este pozo de desesperación.
 
@@ -17,7 +17,7 @@ Como solución a este problema, propongo un conjunto simple de reglas y requisit
 
 En este esquema, los números de versión y la forma en que cambian transmiten significado sobre el código subyacente y lo que ha sido modificado de una versión a la siguiente.
 
-Especificación de versiones semánticas (SemVer)
+## Especificación de versiones semánticas (SemVer)
 
 Las palabras clave "DEBE", "NO DEBE", "REQUERIDO", "DEBERÁ", "NO DEBERÁ", "DEBERÍA", "NO DEBERÍA", "RECOMENDADO", "MAYO" y "OPCIONAL" Para ser interpretado como se describe en el RFC 2119.
 
@@ -39,7 +39,7 @@ La versión principal X (X.y.z | X> 0) DEBE ser incrementada si se introducen ca
 
 Una versión de pre-lanzamiento PUEDE ser denotada agregando un guión y una serie de identificadores separados por puntos inmediatamente después de la versión del parche. Los identificadores DEBEN comprender sólo alfanuméricos ASCII y guión [0-9A-Za-z-]. Los identificadores NO DEBEN estar vacíos. Los identificadores numéricos NO DEBEN incluir ceros a la izquierda. Las versiones de pre-lanzamiento tienen una precedencia menor que la versión normal asociada. Una versión de pre-lanzamiento indica que la versión es inestable y puede que no cumpla con los requisitos de compatibilidad previstos como se indica en la versión normal asociada. Ejemplos: 1.0.0-alpha, 1.0.0-alpha.1, 1.0.0-0.3.7, 1.0.0-x.7.z.92.
 
-Generar metadatos PUEDE denota agregando un signo más
+Generar metadatos PUEDE denota agregando un signo más (+).
 
 
 Versionado Semántico 2.0.0-rc.2
@@ -87,41 +87,3 @@ Un ejemplo simple puede demostrar como el Versionamiento Semántico puede ayudar
 Como desarrollador responsable que eres, claro, querrás verificar que cualquier actualización de paquete funcione como se anunció. El mundo real es complejo; no hay nada que podamos hacer salvo estar atentos. Lo que puedes hacer es dejar que el Versionamiento Semántico te provea de una manera sana de liberar y actualizar paquetes sin tener que entregar nuevas versiones de tus paquetes dependientes, ahorrándote tiempo y molestias.
 
 Si todo esto suena deseable, todo lo que tienes que hacer para comenzar usando Versionamiento Semántico es declarar que lo estás haciendo y seguir las reglas. Haz un link a este sitio desde tu README para que otros conozcan las reglas y se puedan beneficiar de ellas.
-
-FAQ
-
-¿Cómo tengo que hacer con las revisiones en la etapa inicial de desarrollo 0.y.z ?
-
-Lo más facil es empezar tu desarrollo inicial en 0.1.0 e incrementar la versión minor en cada release.
-
-¿Cómo sé cuándo liberar la versión 1.0.0?
-
-Si tu software está siendo usado en producción, probablemente ya deberías estar en 1.0.0. SI tienes una API estable de la cual tus usuarios ya están dependiendo, deberías estar en 1.0.0. Si te preocupa mucho la compatibilidad con versiones anteriores, ya deberías estar en 1.0.0.
-
-¿Esto no desincentiva el desarrollo rápido y las iteraciones cortas?
-
-La versión major en cero se trata de desarrollo rápido. Si estás cambiando la API todos los días debieras o bien estar todavía en la versión 0.y.z o estar trabajando en un branch separado para la próxima versión major.
-
-Si incluso el cambio incompatible con la versión anterior más pequeño requiere un aumento de la versión major ¿No voy a terminar en la versión 42.0.0 demasiado rápido?
-
-Este es un tema de desarrollo responsable y visión anticipada. Los cambios incompatibles no debieran ser introducidos con ligereza al software del cual depende mucho código. El costo de actualizar puede ser significante. Tener que aumentar la versión major para publicar cambios incompatibles significa que vas a pensar bien el efecto de tus cambios, y evaluar el costo/beneficio asociado.
-
-Documentar la API pública entera es demasiado trabajo!
-
-Es tu responsabilidad como desarrollador profesional documentar adecuadamente el software pensado para que lo usen otros. Gestionar la complejidad del software es una parte tremendamente importante de mantener un proyecto eficiente, y es muy dificil de lograr si nadie sabe cómo usar tu software o qué métodos es seguro llamar. A largo plazo, el Versionamiento Semántico, y la insistencia en una API pública bien definida pueden asegurar que todos y todo corra de manera suave.
-
-¿Qué hago si accidentalmente publico un cambio incompatible con la versión anterior como un cambio de versión minor?
-
-Apenas te des cuenta de que rompiste con la especificación de Versionamiento Semántico, repara el problema y publica una nueva versión minor que corrige el problema y recupera la compatiblidad. Incluso en esta circunstancia, es inaceptable modificar releases versionados. Si corresponde, documenta la versión que rompe la especificación e informa a tus usuarios que estén atentos a ella.
-
-¿Qué debería hacer si actualizo mis propias dependencias sin cambiar la API pública?
-
-Eso sería considerado compatible ya que no afecta al API pública. El software que explícitamente depende de las mismas dependencias que tu paquete debiera tener sus propias especificaciones de dependencia y el autor va a notar cualquier conflicto. La determinación de si el cambio es a nivel de patch o minor depende de si actualizaste tus dependencias para arreglar un bug o para agregar funcionalidad nueva. Yo esperaría que haya código adicional si se trata de lo segundo, en cuyo caso el incremento del minor es la opción obvia.
-
-¿Qué debería hacer si el bug que estoy arreglando justamente hace que vuelva a estar de acuerdo con la especificación del API pública? (es decir, el código estaba incorrectamente desincronizado con la documentación del API)
-
-Usa tu sentido común. Si tienes una gran audiencia que se va a ver drásticamente afectada al cambiar el comportamiento a lo que la API pública debía hacer, entonces lo mejor puede ser hacer un release major, incluso si el arreglo es estrictamente un release de tipo patch. Recuerda, el Versionamiento Semántico se trata de incorporar significado a la forma en que el número de versión cambia. Si estos cambios son importantes para tus usuarios, usa el número de versión para informarlos.
-
-¿Cómo debiera controlar la funcionalidad deprecada?
-
-Deprecar (desaprobar) funcionalidad existente es una parte normal del desarrollo de software y es típicamente requerida para avanzar. Cuando desapruebas parte de tu API pública, deberías hacer dos cosas: (1) actualizar tu documentación para permitir que los usuarios sepan del cambio, (2) emitir un nuevo release minor con la desaprobación. Antes de sacar la funcionalidad por completo en un nuevo release major, debería haber al menos un release minor que contenga la desaprobación de manera tal que los usuarios puedan traspasarse a la nueva API de manera suave.
