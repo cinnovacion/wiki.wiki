@@ -2,4 +2,5 @@
 * [Comandos básicos Linux](https://github.com/cinnovacion/wiki/wiki/Comando-básicos-linux)
 * [Instalar Actividades XO](https://github.com/cinnovacion/wiki/wiki/Instalar-Actividades-XO)
 * [Aplicaciones comunes](https://github.com/cinnovacion/wiki/wiki/Aplicaciones-comunes)
+* [Guia basica de Markdown](https://github.com/cinnovacion/wiki/wiki/Guia-basica-de-MarkDown)
 * [MySQL - MariaDB](https://github.com/cinnovacion/wiki/wiki/MySQL---MariaDB)
