@@ -1,27 +1,25 @@
-## [Versionado sematico](http://semver.org/)
+Dado un número de versión MAJOR.MINOR.PATCH, incrementar el:
 
-Dado un número de versión _MAJOR_._MINOR_._PATCH_, incrementar el:
-
-_MAJOR_ versión al realizar cambios de API incompatibles.
-_MINOR_ cuando agrega funcionalidad de una manera compatible con versiones anteriores.
-_PATCH_ cuando haga correcciones de errores compatibles con versiones anteriores.
+MAJOR versión al realizar cambios de API incompatibles.
+MINOR cuando agrega funcionalidad de una manera compatible con versiones anteriores.
+PATCH cuando haga correcciones de errores compatibles con versiones anteriores.
 Las etiquetas adicionales para los metadatos de pre-lanzamiento y de compilación están disponibles como extensiones al formato MAJOR.MINOR.PATCH.
 
 ## Introducción
 
-En el mundo de la administración de software existe un lugar de pavor llamado "_infierno de dependencia_". Cuanto más grande su sistema crece y más paquetes se integran en su software, más probable es que se encuentre, un día, en este pozo de desesperación.
+En el mundo de la administración de software existe un lugar de pavor llamado "infierno de dependencia". Cuanto más grande su sistema crece y más paquetes se integran en su software, más probable es que se encuentre, un día, en este pozo de desesperación.
 
 En sistemas con muchas dependencias, la liberación de nuevas versiones de paquetes puede convertirse rápidamente en una pesadilla. Si las especificaciones de dependencia son demasiado estrictas, corre el riesgo de bloquear la versión (la imposibilidad de actualizar un paquete sin tener que liberar nuevas versiones de cada paquete dependiente). Si las dependencias se especifican demasiado libremente, inevitablemente será mordido por la promiscuidad de la versión (suponiendo compatibilidad con versiones futuras más de lo que es razonable). El infierno de la dependencia es donde estás cuando el bloqueo de la versión y / o la promiscuidad de la versión te impiden avanzar con facilidad y seguridad a tu proyecto.
 
-Como solución a este problema, propongo un conjunto simple de reglas y requisitos que dictan cómo se asignan e incrementan los números de versión. Estas reglas se basan, pero no necesariamente, en prácticas preestablecidas y comunes en uso tanto en software cerrado como de código abierto. Para que este sistema funcione, primero debe declarar una __API__ pública. Esto puede consistir en documentación o ser aplicado por el propio código. Independientemente, es importante que esta __API__ sea clara y precisa. Una vez que identifique su __API__ pública, le comunicará los cambios con incrementos específicos a su número de versión. Considere un formato de versión de _X_._Y_._Z_ (__Major.Minor.Patch__). Las correcciones de errores que no afectan a la __API__ incrementan la versión de revisión, las adiciones/cambios de __API__ compatibles con versiones anteriores incrementan la versión secundaria y los cambios de __API__ incompatibles hacia atrás incrementan la versión principal.
+Como solución a este problema, propongo un conjunto simple de reglas y requisitos que dictan cómo se asignan e incrementan los números de versión. Estas reglas se basan, pero no necesariamente, en prácticas preestablecidas y comunes en uso tanto en software cerrado como de código abierto. Para que este sistema funcione, primero debe declarar una API pública. Esto puede consistir en documentación o ser aplicado por el propio código. Independientemente, es importante que esta API sea clara y precisa. Una vez que identifique su API pública, le comunicará los cambios con incrementos específicos a su número de versión. Considere un formato de versión de X.Y.Z (Major.Minor.Patch). Las correcciones de errores que no afectan a la API incrementan la versión de revisión, las adiciones/cambios de API compatibles con versiones anteriores incrementan la versión secundaria y los cambios de API incompatibles hacia atrás incrementan la versión principal.
 
 En este esquema, los números de versión y la forma en que cambian transmiten significado sobre el código subyacente y lo que ha sido modificado de una versión a la siguiente.
 
 ## Especificación de versiones semánticas (SemVer)
 
-Las palabras clave "_DEBE_", "_NO DEBE_", "_REQUERIDO_", "_DEBERÁ_", "_NO DEBERÁ_", "_DEBERÍA_", "_NO DEBERÍA_", "_RECOMENDADO_", "_MAYO_" y "_OPCIONAL_" Para ser interpretado como se describe en el RFC 2119.
+Las palabras clave "DEBE", "NO DEBE", "REQUERIDO", "DEBERÁ", "NO DEBERÁ", "DEBERÍA", "NO DEBERÍA", "RECOMENDADO", "MAYO" y "OPCIONAL" Para ser interpretado como se describe en el RFC 2119.
 
-El software que usa la versión semántica DEBE declarar una __API__ pública. Esta __API__ podría ser declarada en el propio código o existir estrictamente en la documentación. Sin embargo se hace, debe ser precisa y completa.
+El software que usa la versión semántica DEBE declarar una API pública. Esta API podría ser declarada en el propio código o existir estrictamente en la documentación. Sin embargo se hace, debe ser precisa y completa.
 
 Un número de versión normal DEBE tomar la forma X.Y.Z donde X, Y, y Z son enteros no negativos, y NO DEBE contener ceros a la izquierda. X es la versión principal, Y es la versión secundaria y Z es la versión del parche. Cada elemento DEBE aumentar numéricamente. Por ejemplo: 1.9.0 -> 1.10.0 -> 1.11.0.
 
