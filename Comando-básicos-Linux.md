@@ -12,6 +12,7 @@ Esta pagina contiene varios comando comunes y útiles de la terminal de la mayor
 * [Borrar archivo](#copiar-archivos)
 * [Saber la dirección ip de mi maquina](#saber-la-direcci%C3%B3n-ip-de-mi-maquina)
 * [DNF](#dnf)
+* [URPM](#urpm)
 
 ## Cambiar usuario
 
@@ -77,6 +78,34 @@ $ ip addr
 
 ```shell-script
 # dnf search NombrePaquete
+```
+
+### Desinstalar paquetes
+
+```shell-script
+# dnf autoremove NombrePaquete
+```
+
+## URPM
+
+[Mageia](https://www.mageia.org/es/) ![Mageia Logo](https://github.com/cinnovacion/wiki/blob/master/img/mageia-min.png) usa el gestor de paquetes URPM que se encarga de instalar, eliminar, actualizar y hacer preguntas a los paquetes de software de aplicaciones.
+
+### Instalar aplicaciones
+
+```shell-script
+# urpmi NombrePaquete
+```
+
+### Buscar nombres de paquetes
+
+```shell-script
+# urpmq NombrePaquete
+```
+
+### Desinstalar paquetes
+
+```shell-script
+# urpme NombrePaquete
 ```
 
 ***
