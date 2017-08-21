@@ -1,76 +1,78 @@
 [Markdown](https://guides.github.com/features/mastering-markdown/) es una sintaxis ligera y fácil de usar para diseñar todas las formas de escritura en la plataforma GitHub.
 
-Lo que vas a aprender:
+## ¿Qué es Markdown?
 
-Cómo el formato Markdown facilita la edición colaborativa con estilo
-Cómo se diferencia Markdown de los enfoques de formato tradicionales
-Cómo utilizar Markdown para dar formato al texto
-Cómo aprovechar la renderización automática de Markup de GitHub
-Cómo aplicar las extensiones de Markdown exclusivas de GitHub
-
-¿Qué es Markdown?
 Markdown es una forma de estilo de texto en la web. Controla la visualización del documento; Formatear palabras como negrita o cursiva, agregar imágenes y crear listas son sólo algunas de las cosas que podemos hacer con Markdown. Principalmente, Markdown es sólo texto regular con algunos caracteres no alfabéticos arrojados, como # o *.
 
-Puedes utilizar Markdown más lugares alrededor de GitHub:
-
-Géneros
-Comentarios en problemas y solicitudes de extracción
-Archivos con la extensión .md o .markdown
-Para obtener más información, consulte "Escritura en GitHub" en la Ayuda de GitHub.
-
-
-Ejemplos
-Listas de texto Imágenes Encabezados y citas Código Extras
-Es muy fácil hacer algunas palabras ** negrita ** y otras palabras * cursiva * con Markdown. Incluso puedes [enlazar a Google!] (Http://google.com)
-Es muy fácil hacer algunas palabras en negrita y otras palabras en cursiva con Markdown. Incluso puedes enlazar a Google!
-
-Guía de sintaxis
+## Guía de sintaxis
 Aquí está una descripción de la sintaxis de Markdown que puede utilizar en cualquier lugar de GitHub.com o en sus propios archivos de texto.
 
-Encabezados
+### Encabezados
 
+```markdown
 # Esta es una etiqueta <h1>
 ## Esta es una etiqueta <h2>
 ###### Esta es una etiqueta <h6>
-Énfasis
+```
 
+ ### Énfasis
+
+```markdown
 * Este texto estará en cursiva *
 _Esto también será en cursiva_
 
 ** Este texto será en negrita **
 __Esto también será negrito__
+```
 
 Puedes combinarlos
-Liza
 
-No ordenado
+** __Liza__ **
 
+### No ordenado
+
+´´´markdown
 * Artículo 1
 * Punto 2
   * Punto 2a
   * Punto 2b
-Ordenado
+```
 
+### Ordenado
+
+```markdown
 1. Punto 1
 1. Punto 2
 1. Punto 3
    1. Punto 3 bis
    1. Punto 3b
-Imágenes
+```
 
+### Imágenes
+
+```markdown
 ! [Logo de GitHub] (/ images / logo.png)
 Formato:! [Alt Texto] (url)
-Campo de golf
+´´´
 
+### Campo de golf
+
+```markdown
 Http://github.com - automático!
 [GitHub] (http://github.com)
-Citas en bloque
+´´´
+
+### Citas en bloque
 
 Como decía Kanye West:
-
+ 
+```markdown
 > Estamos viviendo el futuro así
 > El presente es nuestro pasado.
-Código en línea
+```
+
+### Código en línea
+
 
 Creo que deberías usar una
 `<Addr>` elemento aquí en su lugar.
