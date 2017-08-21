@@ -23,22 +23,22 @@ _Esto también será en cursiva_
 
 ** Este texto será en negrita **
 __Esto también será negrito__
+
+_Tu **puedes** combinarlas_
 ```
 
-Puedes combinarlos
+###Listas
 
-** __Liza__ **
+#### No ordenado
 
-### No ordenado
-
-´´´markdown
+```markdown
 * Artículo 1
 * Punto 2
   * Punto 2a
   * Punto 2b
 ```
 
-### Ordenado
+#### Ordenado
 
 ```markdown
 1. Punto 1
