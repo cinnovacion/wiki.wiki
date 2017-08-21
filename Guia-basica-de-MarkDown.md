@@ -2,7 +2,7 @@
 
 ## ¿Qué es Markdown?
 
-Markdown es una forma de estilo de texto en la web. Controla la visualización del documento; Formatear palabras como negrita o cursiva, agregar imágenes y crear listas son sólo algunas de las cosas que podemos hacer con Markdown. Principalmente, Markdown es sólo texto regular con algunos caracteres no alfabéticos arrojados, como # o *.
+Markdown es una forma de estilo de texto en la web. Controla la visualización del documento; Formatear palabras como negrita o cursiva, agregar imágenes y crear listas son sólo algunas de las cosas que podemos hacer con Markdown. Principalmente, Markdown es sólo texto regular con algunos caracteres no alfabéticos arrojados, como `#` o `*`.
 
 ## Guía de sintaxis
 Aquí está una descripción de la sintaxis de Markdown que puede utilizar en cualquier lugar de GitHub.com o en sus propios archivos de texto.
@@ -15,7 +15,7 @@ Aquí está una descripción de la sintaxis de Markdown que puede utilizar en cu
 ###### Esta es una etiqueta <h6>
 ```
 
- ### Énfasis
+### Énfasis
 
 ```markdown
 * Este texto estará en cursiva *
