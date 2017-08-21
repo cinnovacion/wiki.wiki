@@ -1,6 +1,6 @@
 ## [Versionado sematico](http://semver.org/)
 
-Dado un número de versión MAJOR.MINOR.PATCH, incrementar el:
+Dado un número de versión _MAJOR_._MINOR_._PATCH_, incrementar el:
 
 _MAJOR_ versión al realizar cambios de API incompatibles.
 _MINOR_ cuando agrega funcionalidad de una manera compatible con versiones anteriores.
