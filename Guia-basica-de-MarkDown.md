@@ -176,6 +176,6 @@ Cualquier palabra envuelta con dos tildes (como `~~ este ~~`) aparecerá tachada
 
 ### Emoji
 
-GitHub soporta emoji! : Chispas:: camello:: auge:
+GitHub soporta emoji! :Chispas :camello :auge
 
 Para ver una lista de cada imagen que apoyamos, echa un vistazo a la hoja de trucos de Emoji.
