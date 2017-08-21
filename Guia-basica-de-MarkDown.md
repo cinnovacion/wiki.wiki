@@ -148,8 +148,8 @@ Cualquier referencia al hash SHA-1 de un commit se convertirá automáticamente 
 
 ```javascript
 16c999e8c71134401a78d4d46435517b2271d6ac
-Mojombo @ 16c999e8c71134401a78d4d46435517b2271d6ac
-Mojombo / github-aromatizado-markdown @ 16c999e8c71134401a78d4d46435517b2271d6ac
+mojombo@16c999e8c71134401a78d4d46435517b2271d6ac
+mojombo/github-flavored-markdown@16c999e8c71134401a78d4d46435517b2271d6ac
 ```
 
 ### Hacer referencias dentro de un repositorio
@@ -157,9 +157,9 @@ Mojombo / github-aromatizado-markdown @ 16c999e8c71134401a78d4d46435517b2271d6ac
 Cualquier número que se refiera a una solicitud de problema o extracción se convertirá automáticamente en un enlace.
 
 ```javascript
-# 1
-Mojombo # 1
-Mojombo / github-flavored-markdown # 1
+#1
+mojombo#1
+mojombo/github-flavored-markdown#1
 ```
 
 ### Nombre de usuario @mentions
