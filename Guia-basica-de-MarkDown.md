@@ -1,9 +1,4 @@
-MarkDown
-(https://guides.github.com/features/mastering-markdown/)
-
-Guia basica de MarkDown
-
-Markdown es una sintaxis ligera y fácil de usar para diseñar todas las formas de escritura en la plataforma GitHub.
+[Markdown](https://guides.github.com/features/mastering-markdown/) es una sintaxis ligera y fácil de usar para diseñar todas las formas de escritura en la plataforma GitHub.
 
 Lo que vas a aprender:
 
