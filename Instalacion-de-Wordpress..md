@@ -20,10 +20,13 @@ $ su
 ## Descargar Wordpress
 [Descargar Wordpress](https://wordpress.org/ "Wordpress.org")
 
-## Copiar Wordpress en Apache
+## Descomprimir .zip
 ```shell-script
-# cp -r /Carpeta-origen /var/www/html
+# unzip wordpress.zip
 ```
+## Copiar Wordpress en Apache
+Copia el contenido de la carpeta WordPress (no la carpeta sino el contenido de la misma) descomprimida a tu servidor /var/www/html.
+
 ## Crear Base de Datos
 1. Entrar a MariaDB
 2. Crear Base de datos
