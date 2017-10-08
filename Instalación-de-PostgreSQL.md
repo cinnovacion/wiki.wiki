@@ -29,7 +29,7 @@ ALTER USER "postgres" WITH PASSWORD 'new_password';
 ## Editar permisos de postgres
 ```shell-script
 $ su
-$ vim /var/lib/pgsql/data/pg_hba.conf
+# vim /var/lib/pgsql/data/pg_hba.conf
 ```
 ```shell-script
 # Local networks
